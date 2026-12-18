@@ -24,7 +24,7 @@ Dapur Jajanan Ibu merupakan website informasi dan promosi UMKM yang bergerak di 
 - Bootstrap
 - AdminLTE
 - HTML, CSS, dan JavaScript
-# Databas
+# Database
 Database yang digunakan bernama dapur_jajanan_ibu, dengan tabel:
 - users
 - jajanan
